@@ -6,14 +6,14 @@ import { BrowserRouter, HashRouter} from 'react-router-dom'
 import StoreContextProvider from './context/StoreContext.jsx'
 
 createRoot(document.getElementById('root')).render(
-  // <BrowserRouter>
-  <HashRouter>
+  <BrowserRouter>
+  {/* <HashRouter> */}
    <StoreContextProvider>
     <App />
 
   </StoreContextProvider>
-  </HashRouter> 
+  {/* </HashRouter>  */}
      
-    // </BrowserRouter>
+   </BrowserRouter>
   
 )
